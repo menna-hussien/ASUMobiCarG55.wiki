@@ -2,7 +2,7 @@
 2. Plan
 3. Components
 4. Design
-5.Directions and Ultrasonic
+5. Directions and Ultrasonic
   * Description
   * physics & theory of operation 
   * Thinking about code
