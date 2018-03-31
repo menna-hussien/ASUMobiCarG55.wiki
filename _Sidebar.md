@@ -5,21 +5,21 @@
 5. Directions and Ultrasonic
   * Description
   * physics & theory of operation 
-  * Thinking about code
-    * overall idea
-    * Searched and used libraries
-    * Connecting to bluetooth module
-    * Trials made,problems faced and decided solutions
-  * How to simulate
-  * online videos for already made car
+  * Thinking about code D/U
+    * overall idea D/U
+    * Searched and used libraries D/U
+    * Connecting to bluetooth module D/U
+    * Trials made,problems faced and decided solutions D/U
+  * How to simulate D/U
+  * online videos for already made car D/U
 
 6.Line Follower
-  * Description
-  * physics & theory of operation 
-  * Thinking about code
-    * overall idea
-    * Searched and used libraries
-    * Connecting to bluetooth
-    * Trials made,problems faced and decided solutions
-  * How to simulate
-  * online videos for already made car
+  * Description LF
+  * physics & theory of operation LF 
+  * Thinking about code LF
+    * overall idea LF
+    * Searched and used libraries LF
+    * Connecting to bluetooth LF
+    * Trials made,problems faced and decided solutions LF
+  * How to simulate LF
+  * online videos for already made car LF
