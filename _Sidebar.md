@@ -2,9 +2,9 @@
 2. Plan
 3. Components
 4. Design
-5. Directions and Ultrasonic
-  * Description
-  * physics & theory of operation 
+5. Directions and Ultrasonic (D/U)
+  * Description D/U
+  * physics & theory of operation D/U
   * Thinking about code D/U
     * overall idea D/U
     * Searched and used libraries D/U
@@ -13,7 +13,7 @@
   * How to simulate D/U
   * online videos for already made car D/U
 
-6.Line Follower
+6.Line Follower (LF)
   * Description LF
   * physics & theory of operation LF 
   * Thinking about code LF
