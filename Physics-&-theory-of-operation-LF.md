@@ -1,7 +1,9 @@
-Welcome to the ASUMobiCarG55 wiki!
+
 This is how does line tracker IR sensor works and the logic design of it 's circuit:
+
 -this video shows how infrared sensors work when it is placed on white track or a black one:
 https://www.youtube.com/watch?v=dV71rviWgPY
+
 -these videos show the algorithm of line follower logic circuit:
 part 1:
 https://www.youtube.com/watch?v=ris9G7y5u4o&t=26s
