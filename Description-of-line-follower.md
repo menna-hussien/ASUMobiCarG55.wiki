@@ -10,3 +10,6 @@ and physics found in real cars. Four tires driven by
 a rear wheel drive and a limited turning radius
 controlled by a front steering axle mimic basic
 drive and steering functions of real cars.
+-The used sensor details: http://www.fut-electronics.com/wp-content/plugins/fe_downloads/Uploads/3way_line_tracker_sensor_tutorial.pdf
+-why using three sensors ?
+-Reasons:increasing the chance of finding line faster,better track detection for complex tracks,decreasing the probability of deflection from track than using one sensor.  
