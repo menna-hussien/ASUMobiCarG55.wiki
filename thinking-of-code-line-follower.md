@@ -1,0 +1,1 @@
+frist we have 3 sensor so we need 8 condition to write code , I search for diffrent codes on intrnet like :https://circuitdigest.com/microcontroller-projects/line-follower-robot-using-arduino & https://www.electronicshub.org/arduino-line-follower-robot/ & http://www.instructables.com/id/Arduino-Based-Line-Tracker-Robot/  so i write code like this but suit with my condition.
