@@ -12,6 +12,6 @@ Cars are powered by various sources. Electric models are powered by small but po
 In both of these categories, both on-road and off-road vehicles are available. Off-road models, which are built with fully functional off-road suspensions, and a wide tire selection, can be used on various types of terrain. On-road cars, with a much less robust suspension, are strictly limited to smooth, paved surfaces. In the past decade, advances in "on-road" vehicles have made their suspension as adjustable as many full scale race cars, today.
 or refer to this link " https://en.wikipedia.org/wiki/Radio-controlled_car".
 
-4-Stages of the project : 3 stages where they are described in the attached link "https://sites.google.com/prod/view/asucontrolcomponents/project"
+4-Stages of the project : 3 stages and they are described in the attached link "https://sites.google.com/prod/view/asucontrolcomponents/project"
 
 
