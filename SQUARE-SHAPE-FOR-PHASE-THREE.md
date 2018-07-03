@@ -1,0 +1,2 @@
+-DUE TO ERRORS IN THE ACCURATE MOVEMENT READINGS WE NEEDED TO WORK IN PRALLEL ON A PLAN ((B))::::
+We used delays to get the distance moved by the car on ground.By doing many try and error times we got that each 1 s the car moves 65cm although speed entered by arduino equals to 100 ,we used this ratio to calculate the required delay to make the car move the required  side length of the square and and then by same method we get the right angle required .
