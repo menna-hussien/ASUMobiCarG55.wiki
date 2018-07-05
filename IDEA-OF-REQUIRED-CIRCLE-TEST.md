@@ -1,0 +1,1 @@
+ we use encoders to count number of steps the car should move to finish the circumference of circle and then try to divide these number of steps on the forward and angle functions using encoders until reaching the required radius of circle  .but problems of friction and instability of car makes a big error and a recognized inaccuracy .  
